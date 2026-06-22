@@ -1,0 +1,1 @@
+console.log("Web Tugas Semester 2 berhasil dimuat");
