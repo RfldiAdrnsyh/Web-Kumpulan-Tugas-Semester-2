@@ -1,23 +1,39 @@
-# Web Kumpulan Tugas Semester 2
+# Web Tugas-tugas Semester 2
 
-Repository ini berisi kumpulan tugas dan project yang dikerjakan selama Semester 2 - Diploma IV Teknik Rekayasa Perangkat Lunak, Politeknik Mardira Indonesia.
+Repository ini berisi kumpulan tugas HTML, CSS, dan JavaScript yang dikerjakan selama Semester 2 - Diploma IV Teknik Rekayasa Perangkat Lunak, Politeknik Mardira Indonesia.
 
 ## 📌 Tentang
-Repository ini dibuat untuk mendokumentasikan progres belajar dan menyimpan seluruh tugas dari berbagai mata kuliah, sekaligus sebagai bahan persiapan menghadapi UAS.
+Repository ini dibuat untuk mendokumentasikan progres belajar JavaScript (looping, function, kondisi, operator, dll) sekaligus sebagai bahan persiapan menghadapi UAS.
 
 ## 🛠️ Tech Stack
-- HTML, CSS, JavaScript
+- HTML
+- CSS
+- JavaScript
 
 ## 📂 Struktur Repository
 ```
 .
-├── tugas-html-css-js/
-├── tugas-java/
-├── tugas-basis-data/
+├── assets/css/
+├── do while/
+│   └── latihan do while/
+├── Function Js/
+│   ├── Konversi Nilai Ujian/
+│   └── looping/
+│       ├── daftar hadir/
+│       └── nama/
+├── latihan while dan do while/
+│   ├── do while/
+│   └── while/
+├── Pertemuan 10 (Belajar JavaScript)/
+│   └── assets/css/
+├── While/
+│   └── hitung mundur/
+├── js/
+├── index.html
 └── README.md
 ```
 
 ## 👤 Author
-**Rifaldi Adriansyah**
+**Rifaldi Adrnsyh**
 NIM: 2501010107
 D4 - Teknik Rekayasa Perangkat Lunak, Politeknik Mardira Indonesia
